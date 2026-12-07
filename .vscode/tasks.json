@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build portfolio",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Set-Location 'C:\\Users\\tanuj\\Downloads\\Peach-Portfolio-main\\Peach-Portfolio-main'; npm run build; $result=$LASTEXITCODE; if (Test-Path '.vscode\\tasks.json') { Remove-Item '.vscode\\tasks.json' -Force }; if ((Test-Path '.vscode') -and ((Get-ChildItem '.vscode' -Force | Measure-Object).Count -eq 0)) { Remove-Item '.vscode' -Force }; exit $result"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Build requested portfolio project",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"cd /d C:\\Users\\tanuj\\Downloads\\Peach-Portfolio-main\\Peach-Portfolio-main && npm run build"
+			],
+			"isBackground": false
+		}
+	]
+}
