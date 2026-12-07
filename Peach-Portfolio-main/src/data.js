@@ -19,13 +19,6 @@ export const profile = {
   avatar: 'img/faces/profile.jpeg',
 }
 
-// quick stats under your intro
-export const heroCounts = [
-  { value: 'Java', label: '& Full-Stack' },
-  { value: 'React', label: '& Node.js' },
-  { value: '8.79', label: 'CGPA' },
-]
-
 /* visual: 'gauge' | 'heatmap' | 'outfit' (illustrated art), or add image: 'img/...' */
 export const projects = [
   {
@@ -85,7 +78,7 @@ export const scoreboard = [
 ]
 // [title, issuer, brand icon key from src/lib/brands.js]
 export const certifications = [
-  ['SQL Virtual Intern', 'Elevet Lab', 'mongodb'],
+  ['Deloitte Australia - Cyber Job Simulation', 'Forage', ''],
   ['Green Skills & AI', 'Skills4Future · Edunet Foundation & AICTE', 'github'],
   ['Machine Learning & AI', 'AWS Academy', 'oracle'],
   ['Lila Poonawalla Scholarship', 'Lila Poonawalla Foundation', 'googlecloud'],
